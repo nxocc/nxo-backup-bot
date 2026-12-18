@@ -1,0 +1,32 @@
+{
+  "name": "nxo-backup-bot",
+  "version": "1.0.0",
+  "description": "Back up your whole Discord server and restore it with one command. By nxo.cc.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "discord.js",
+    "backup",
+    "server-backup",
+    "components-v2"
+  ],
+  "homepage": "https://nxoc.de",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nxocc/nxo-backup-bot.git"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10"
+  }
+}

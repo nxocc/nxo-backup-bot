@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Backups (contain server data – never push them)
+data/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
