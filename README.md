@@ -9,7 +9,7 @@ Roles, channels, permissions, settings, emojis and bans – saved in seconds, re
 [![discord.js](https://img.shields.io/badge/discord.js-14.28-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.js.org/)
 [![License](https://img.shields.io/badge/License-MIT-7C5CFF?style=flat-square)](LICENSE)
 
-[Website](https://nxoc.de) · [Discord](https://discord.gg/noxcc)
+[Website](https://nxoc.de) · [Discord](https://discord.gg/nxocc)
 
 </div>
 
@@ -180,7 +180,7 @@ Ideas or bugs? Open an issue or join the Discord.
 ## Community
 
 - Website: [nxoc.de](https://nxoc.de)
-- Discord: [discord.gg/noxcc](https://discord.gg/noxcc)
+- Discord: [discord.gg/noxcc](https://discord.gg/nxocc)
 
 ## License
 
